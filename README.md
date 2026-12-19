@@ -4,7 +4,7 @@
 
 **Data.** One snapshot from the public Deribit API (no key), 2026-12-19 10:42 UTC. 358 out-of-the-money quotes with a bid above zero and |ln(K/F)| <= 1, 8 of 12 expiries (4 to 279 days). I could not confirm Deribit's terms allow redistribution, so `download.py` fetches the data. A new download gives different numbers.
 
-**Method.** Black-76 in units of the forward, rate 0 (matches Deribit's mark to 3.5e-6 BTC). Every 4th strike per expiry is held out, never the highest: 85 held out, 273 for training. SVI is fitted by least squares on (model - mid) / half-spread. Baselines, same loss: a 3-parameter quadratic in total variance, and one flat volatility. Butterfly: Gatheral's g(k) >= 0. Calendar: total variance rises with expiry at the same k. Grid k in [-1, 1].
+**Method.** Black-76 in units of the forward, rate 0 (matches Deribit's mark to 3.5e-6 BTC). Every 4th strike per expiry is held out, never the highest: 85 held out, 273 for training. SVI is fitted by least squares on (model - mid) / half-spread. Baselines: a 3-parameter quadratic in total variance with the same loss, and one flat volatility (median of the mid-implied variances). Butterfly: Gatheral's g(k) >= 0. Calendar: total variance rises with expiry at the same k. Grid k in [-1, 1].
 
 **Known at decision time.** Only the snapshot quotes. I saw held-out numbers on earlier snapshots. The edge rule and baselines came after the first results (the first rule gave 85 of 87 inside).
 
