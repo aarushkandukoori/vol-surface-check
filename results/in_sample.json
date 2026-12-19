@@ -1,0 +1,82 @@
+{
+ "counts": {
+  "all_options": 1008,
+  "two_sided": 962,
+  "two_sided_otm": 458,
+  "near_the_money": 426,
+  "expiries_before_filter": 12,
+  "used": 358,
+  "expiries": 8,
+  "train": 273,
+  "median_abs_mark_price_gap_btc": 3.506468104444438e-06,
+  "snapshot_utc": "2026-12-19 10:42:51.247000",
+  "train_inside_svi": 0.9304029304029304,
+  "train_inside_flat_vol": 0.08058608058608059,
+  "train_inside_quadratic": 0.6043956043956044
+ },
+ "calendar": [
+  {
+   "short": "2026-12-23",
+   "long": "2026-12-25",
+   "bad_in_range": 0,
+   "points_in_range": 47,
+   "worst_gap_in_range": 0.002081907897688782,
+   "bad_on_grid": 137,
+   "worst_gap_on_grid": -0.013258170700397878
+  },
+  {
+   "short": "2026-12-25",
+   "long": "2027-01-01",
+   "bad_in_range": 0,
+   "points_in_range": 138,
+   "worst_gap_in_range": 0.00404295134574746,
+   "bad_on_grid": 0,
+   "worst_gap_on_grid": 0.00404295134574746
+  },
+  {
+   "short": "2027-01-01",
+   "long": "2027-01-29",
+   "bad_in_range": 0,
+   "points_in_range": 138,
+   "worst_gap_in_range": 0.023294067332224264,
+   "bad_on_grid": 91,
+   "worst_gap_on_grid": -0.13112467975766978
+  },
+  {
+   "short": "2027-01-29",
+   "long": "2027-02-26",
+   "bad_in_range": 0,
+   "points_in_range": 301,
+   "worst_gap_in_range": 0.01714309056570537,
+   "bad_on_grid": 0,
+   "worst_gap_on_grid": 0.01714309056570537
+  },
+  {
+   "short": "2027-02-26",
+   "long": "2027-03-26",
+   "bad_in_range": 0,
+   "points_in_range": 301,
+   "worst_gap_in_range": 0.01337065595870901,
+   "bad_on_grid": 25,
+   "worst_gap_on_grid": -0.01174874295499137
+  },
+  {
+   "short": "2027-03-26",
+   "long": "2027-06-25",
+   "bad_in_range": 0,
+   "points_in_range": 365,
+   "worst_gap_in_range": 0.056861388568565124,
+   "bad_on_grid": 0,
+   "worst_gap_on_grid": 0.056861388568565124
+  },
+  {
+   "short": "2027-06-25",
+   "long": "2027-09-24",
+   "bad_in_range": 0,
+   "points_in_range": 367,
+   "worst_gap_in_range": 0.05364013670284973,
+   "bad_on_grid": 0,
+   "worst_gap_on_grid": 0.05364013670284973
+  }
+ ]
+}

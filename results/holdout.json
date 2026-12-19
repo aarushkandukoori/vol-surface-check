@@ -1,0 +1,192 @@
+{
+ "n": 85,
+ "inside_svi": 0.9764705882352941,
+ "n_inside_svi": 83,
+ "inside_quadratic": 0.6235294117647059,
+ "inside_flat_vol": 0.058823529411764705,
+ "inside_mark": 0.9882352941176471,
+ "naive_std_error": 0.016440902560995577,
+ "median_abs_z": 0.28979925962365544,
+ "by_expiry": [
+  {
+   "expiry": "2026-12-23",
+   "n": 3,
+   "inside_svi": 1.0,
+   "inside_quadratic": 1.0,
+   "inside_flat_vol": 0.0,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.02803465507193045
+  },
+  {
+   "expiry": "2026-12-25",
+   "n": 8,
+   "inside_svi": 0.875,
+   "inside_quadratic": 0.25,
+   "inside_flat_vol": 0.0,
+   "inside_mark": 0.875,
+   "above_ask": 0.125,
+   "below_bid": 0.0,
+   "median_abs_z": 0.5404169832723956
+  },
+  {
+   "expiry": "2027-01-01",
+   "n": 5,
+   "inside_svi": 1.0,
+   "inside_quadratic": 1.0,
+   "inside_flat_vol": 0.0,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.23456286257125955
+  },
+  {
+   "expiry": "2027-01-29",
+   "n": 18,
+   "inside_svi": 0.9444444444444444,
+   "inside_quadratic": 0.4444444444444444,
+   "inside_flat_vol": 0.0,
+   "inside_mark": 1.0,
+   "above_ask": 0.05555555555555555,
+   "below_bid": 0.0,
+   "median_abs_z": 0.4650154956615081
+  },
+  {
+   "expiry": "2027-02-26",
+   "n": 12,
+   "inside_svi": 1.0,
+   "inside_quadratic": 0.9166666666666666,
+   "inside_flat_vol": 0.16666666666666666,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.20267718429451093
+  },
+  {
+   "expiry": "2027-03-26",
+   "n": 13,
+   "inside_svi": 1.0,
+   "inside_quadratic": 0.6923076923076923,
+   "inside_flat_vol": 0.07692307692307693,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.33686035642691103
+  },
+  {
+   "expiry": "2027-06-25",
+   "n": 13,
+   "inside_svi": 1.0,
+   "inside_quadratic": 0.5384615384615384,
+   "inside_flat_vol": 0.07692307692307693,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.21125452780477152
+  },
+  {
+   "expiry": "2027-09-24",
+   "n": 13,
+   "inside_svi": 1.0,
+   "inside_quadratic": 0.6153846153846154,
+   "inside_flat_vol": 0.07692307692307693,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.13761080456264885
+  }
+ ],
+ "by_moneyness": [
+  {
+   "k_bucket": "-0.6 to -0.3",
+   "n": 5,
+   "inside_svi": 1.0,
+   "inside_quadratic": 1.0,
+   "inside_flat_vol": 0.0,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.3688668552820777
+  },
+  {
+   "k_bucket": "-0.3 to -0.1",
+   "n": 6,
+   "inside_svi": 0.8333333333333334,
+   "inside_quadratic": 0.5,
+   "inside_flat_vol": 0.0,
+   "inside_mark": 1.0,
+   "above_ask": 0.16666666666666666,
+   "below_bid": 0.0,
+   "median_abs_z": 0.4418535791141287
+  },
+  {
+   "k_bucket": "-0.1 to 0.1",
+   "n": 19,
+   "inside_svi": 1.0,
+   "inside_quadratic": 0.5789473684210527,
+   "inside_flat_vol": 0.05263157894736842,
+   "inside_mark": 0.9473684210526315,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.21125452780477152
+  },
+  {
+   "k_bucket": "0.1 to 0.3",
+   "n": 15,
+   "inside_svi": 1.0,
+   "inside_quadratic": 0.6,
+   "inside_flat_vol": 0.0,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.25392563486081854
+  },
+  {
+   "k_bucket": "0.3 to 0.6",
+   "n": 20,
+   "inside_svi": 1.0,
+   "inside_quadratic": 0.65,
+   "inside_flat_vol": 0.05,
+   "inside_mark": 1.0,
+   "above_ask": 0.0,
+   "below_bid": 0.0,
+   "median_abs_z": 0.3045647728538068
+  },
+  {
+   "k_bucket": "0.6 to 1.0",
+   "n": 20,
+   "inside_svi": 0.95,
+   "inside_quadratic": 0.6,
+   "inside_flat_vol": 0.15,
+   "inside_mark": 1.0,
+   "above_ask": 0.05,
+   "below_bid": 0.0,
+   "median_abs_z": 0.26625915921514126
+  }
+ ],
+ "by_spread": [
+  {
+   "spread_bucket": "half-spread < 10% of mid",
+   "n": 77,
+   "inside_svi": 0.987012987012987,
+   "inside_quadratic": 0.6493506493506493,
+   "inside_flat_vol": 0.06493506493506493,
+   "inside_mark": 0.987012987012987,
+   "above_ask": 0.012987012987012988,
+   "below_bid": 0.0,
+   "median_abs_z": 0.23456286257125955
+  },
+  {
+   "spread_bucket": "half-spread >= 10% of mid",
+   "n": 8,
+   "inside_svi": 0.875,
+   "inside_quadratic": 0.375,
+   "inside_flat_vol": 0.0,
+   "inside_mark": 1.0,
+   "above_ask": 0.125,
+   "below_bid": 0.0,
+   "median_abs_z": 0.5415313109932887
+  }
+ ]
+}
